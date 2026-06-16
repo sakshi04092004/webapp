@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>DevOps Practical</title>
+</head>
+<body>
+<h1>Hello Jenkins Deployment</h1>
+<h2>Welcome to DevOps Lab</h2>
+</body>
+</html>
